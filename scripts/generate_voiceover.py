@@ -2,6 +2,8 @@ import asyncio
 import os
 import edge_tts
 
+import utils.transport
+import utils.session
 VOICE = "en-US-ChristopherNeural"
 OUTPUT_DIR = os.path.join(os.getcwd(), "public", "audio")
 PREVIEW_AUDIO_DIR = os.path.join(os.getcwd(), "src", "preview", "audio")
